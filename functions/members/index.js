@@ -119,8 +119,15 @@ export async function onRequestGet({ request, env }) {
 <h2>Upcoming Races &amp; Events</h2>
 <p>Team calendar coming soon.</p>
 
+
 <h2>Team Store</h2>
-<p>Coming soon.</p>
+<p>
+  <a href="https://therunhouse.com/collections/noreasters-track-club"
+     target="_blank" rel="noopener noreferrer">
+    Shop the Team Store
+  </a>
+</p>
+
 
           </div>
         </section>
